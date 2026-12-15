@@ -6,8 +6,9 @@ contents="$app/Contents"
 res="$contents/Resources"
 mkdir -p "$contents/MacOS" "$res"
 cp Info.plist "$contents/"
+cp LICENSE "$res/LICENSE.txt"
 cp DiscLabel.png "$res/"
-if [ ! -f "$res/SnowLotus.icns" ] || [ SnowLotus.png -nt "$res/SnowLotus.icns" ]; then
+if [ ! -f "$res/SnowLotus.icns" ] || [ ! -f "$res/Flower.png" ] || [ SnowLotus.png -nt "$res/SnowLotus.icns" ]; then
   temp=$(mktemp -d)
   icons="$temp/SnowLotus.iconset"
   mkdir -p "$icons"

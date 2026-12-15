@@ -1,6 +1,7 @@
-<p align="center"><img src="SnowLotus.png" width="108" alt="像素雪莲"></p>
+<p align="center"><a href="https://github.com/FFF-666/SnowLotus/releases/download/v1.1/SnowLotus.png"><img src="SnowLotus.png" width="144" alt="像素雪莲，点按下载原图"></a></p>
 <h1 align="center">雪莲 · Snow Lotus</h1>
 <p align="center">一款为 LG BP55EB40 写的 macOS 音乐 CD 播放器与无损抓轨工具</p>
+<p align="center"><strong><a href="https://github.com/FFF-666/SnowLotus/releases/download/v1.1/SnowLotus-1.1-macOS-arm64.zip">下载雪莲 1.1 · Apple Silicon</a></strong>　｜　<a href="https://github.com/FFF-666/SnowLotus/releases/download/v1.1/SnowLotus.png">图标 PNG</a>　｜　<a href="https://github.com/FFF-666/SnowLotus/releases/download/v1.1/SnowLotus.icns">图标 ICNS</a></p>
 <p align="center"><a href="#安装">安装</a> · <a href="#听歌和抓轨">使用</a> · <a href="docs/READING.md">读盘实验</a> · <a href="docs/RELEASE.md">更新记录</a></p>
 
 ## 一连接 Mac 就掉盘，怎么办？
@@ -23,10 +24,18 @@
 
 ## 安装
 
-需要 Apple Silicon Mac、macOS 14 或更高版本，以及能提供 Swift 5.10 及以上工具链的 Xcode 或 Command Line Tools。首次构建前可运行 `xcode-select --install`。没有第三方运行库。
+### 下载应用
+
+在 [Releases](https://github.com/FFF-666/SnowLotus/releases/tag/v1.1) 下载 `SnowLotus-1.1-macOS-arm64.zip`，解压后将「雪莲」拖进「应用程序」。需要 Apple Silicon Mac 和 macOS 14 或更高版本。
+
+应用采用本机临时签名，未经 Apple 公证。macOS 可能阻止首次打开。请先核对来源和 [SHA-256 清单](https://github.com/FFF-666/SnowLotus/releases/download/v1.1/SHA256SUMS.txt)，并参考 [Apple 的安全说明](https://support.apple.com/zh-cn/102445)。也可以从下方源码自行构建。
+
+### 从源码构建
+
+需要能提供 Swift 5.10 及以上工具链的 Xcode 或 Command Line Tools。首次构建前可运行 `xcode-select --install`。没有第三方运行库。
 
 ```sh
-git clone https://github.com/FFF-666/SnowLotus.git
+git clone --branch v1.1 https://github.com/FFF-666/SnowLotus.git
 cd SnowLotus
 ./build.sh -O
 open build/雪莲.app
