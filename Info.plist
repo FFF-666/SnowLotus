@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>雪莲</string>
+<key>CFBundleDisplayName</key><string>雪莲</string>
+<key>CFBundleIdentifier</key><string>local.snowlotus.CDPlayer</string>
+<key>CFBundleExecutable</key><string>SnowLotus</string>
+<key>CFBundleIconFile</key><string>SnowLotus</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleVersion</key><string>2</string>
+<key>CFBundleShortVersionString</key><string>1.1</string>
+<key>CFBundleDevelopmentRegion</key><string>zh_CN</string>
+<key>CFBundleLocalizations</key><array><string>zh_CN</string></array>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSRemovableVolumesUsageDescription</key><string>雪莲需要读取音乐 CD 的音轨以播放和导出 WAV 文件。</string>
+<key>NSPrincipalClass</key><string>NSApplication</string>
+</dict></plist>

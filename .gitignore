@@ -1,0 +1,14 @@
+.DS_Store
+.build/
+build/
+*.app/
+*.wav
+*.m4a
+*.flac
+*.aiff
+*.bin
+*.part
+*.log
+*.zip
+*.dSYM/
+.personal/
