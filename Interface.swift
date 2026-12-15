@@ -15,6 +15,7 @@ extension Color {
 }
 
 let logo = NSImage(contentsOf: Bundle.main.url(forResource: "Flower", withExtension: "png")!)!
+let discLabel = NSImage(contentsOf: Bundle.main.url(forResource: "DiscLabel", withExtension: "png")!)!
 struct IconKey: View {
     let icon: String, hint: String
     var size: CGFloat = 15
@@ -132,7 +133,7 @@ struct DiscArt: View {
                     let spin = playing && !reduce ? ctx.date.timeIntervalSince(epoch) * 14.0 : 0.0
                     ZStack {
                         Circle().fill(Color(0x020F22))
-                        Image(nsImage: logo).resizable().interpolation(.none).scaledToFit().scaleEffect(0.91)
+                        Image(nsImage: discLabel).resizable().interpolation(.none).scaledToFit().scaleEffect(0.91)
                         Circle().stroke(Color.mist.opacity(0.4), lineWidth: 1).padding(3)
                     }.clipShape(Circle()).rotationEffect(.degrees(phase + spin))
                 }.frame(width: s * 0.412, height: s * 0.412)

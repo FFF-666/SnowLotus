@@ -7,7 +7,7 @@
 <key>CFBundleExecutable</key><string>SnowLotus</string>
 <key>CFBundleIconFile</key><string>SnowLotus</string>
 <key>CFBundlePackageType</key><string>APPL</string>
-<key>CFBundleVersion</key><string>2</string>
+<key>CFBundleVersion</key><string>3</string>
 <key>CFBundleShortVersionString</key><string>1.1</string>
 <key>CFBundleDevelopmentRegion</key><string>zh_CN</string>
 <key>CFBundleLocalizations</key><array><string>zh_CN</string></array>

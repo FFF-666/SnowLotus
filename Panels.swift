@@ -16,7 +16,7 @@ struct Mini: View {
                     colors: [Color(0x839AA9), .ivory, .jade, .mist, .white, .mist],
                     center: .center
                 ))
-                Image(nsImage: logo).resizable().clipShape(Circle()).padding(14)
+                Image(nsImage: discLabel).resizable().clipShape(Circle()).padding(14)
             }.frame(width: 56, height: 56)
             VStack(spacing: 4) {
                 HStack {
