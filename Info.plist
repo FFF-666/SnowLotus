@@ -7,12 +7,12 @@
 <key>CFBundleExecutable</key><string>SnowLotus</string>
 <key>CFBundleIconFile</key><string>SnowLotus</string>
 <key>CFBundlePackageType</key><string>APPL</string>
-<key>CFBundleVersion</key><string>4</string>
-<key>CFBundleShortVersionString</key><string>1.1</string>
+<key>CFBundleVersion</key><string>6</string>
+<key>CFBundleShortVersionString</key><string>1.2.1</string>
 <key>CFBundleDevelopmentRegion</key><string>zh_CN</string>
 <key>CFBundleLocalizations</key><array><string>zh_CN</string></array>
 <key>LSMinimumSystemVersion</key><string>14.0</string>
 <key>NSHighResolutionCapable</key><true/>
-<key>NSRemovableVolumesUsageDescription</key><string>雪莲需要读取音乐 CD 的音轨以播放和导出 WAV 文件。</string>
+<key>NSRemovableVolumesUsageDescription</key><string>雪莲需要读取音乐 CD 与数据音乐光盘以播放、校验和导入本地资料库。</string>
 <key>NSPrincipalClass</key><string>NSApplication</string>
 </dict></plist>

@@ -1,30 +1,35 @@
-<p align="center"><a href="https://github.com/FFF-666/SnowLotus/releases/download/v1.1/SnowLotus.png"><img src="SnowLotus.png" width="144" alt="像素雪莲，点按下载原图"></a></p>
+<p align="center"><a href="https://github.com/FFF-666/SnowLotus/releases/download/v1.2.1/SnowLotus.png"><img src="SnowLotus.png" width="144" alt="像素雪莲，点按下载原图"></a></p>
 <h1 align="center">雪莲 · Snow Lotus</h1>
-<p align="center"><strong>Mac 上一听歌就下班的光驱，让它回来上班。</strong><br>为 LG BP55EB40 写的 macOS 音乐 CD 播放器和无损抓轨工具</p>
-<p align="center"><strong><a href="https://github.com/FFF-666/SnowLotus/releases/download/v1.1/SnowLotus-1.1-macOS-arm64.zip">下载雪莲 1.1 · Apple Silicon</a></strong>　｜　<a href="https://github.com/FFF-666/SnowLotus/releases/download/v1.1/SnowLotus.png">图标 PNG</a>　｜　<a href="https://github.com/FFF-666/SnowLotus/releases/download/v1.1/SnowLotus.icns">图标 ICNS</a></p>
+<p align="center"><strong>Mac 上一听歌就下班的光驱，让它回来上班。</strong><br>为 LG BP55EB40 写的 macOS 音乐 CD / 数据音乐光盘播放器与无损抓轨工具</p>
+<p align="center"><strong><a href="https://github.com/FFF-666/SnowLotus/releases/download/v1.2.1/SnowLotus-1.2.1-macOS-arm64.zip">下载雪莲 1.2.1 · Apple Silicon</a></strong>　｜　<a href="https://github.com/FFF-666/SnowLotus/releases/download/v1.2.1/SnowLotus.png">图标 PNG</a>　｜　<a href="https://github.com/FFF-666/SnowLotus/releases/download/v1.2.1/SnowLotus.icns">图标 ICNS</a></p>
 <p align="center"><a href="#安装">安装</a> · <a href="#听歌和抓轨">使用</a> · <a href="docs/READING.md">读盘实验</a> · <a href="docs/RELEASE.md">更新记录</a></p>
 
 ## 下载、安装与系统版本选择
 
 | 你的设备 / 系统 | 应该用什么 | 获取方式 |
 |---|---|---|
-| **Mac（Apple Silicon，macOS 14+）** | **雪莲 `SnowLotus-1.1-macOS-arm64.zip`** | [下载 v1.1 Release](https://github.com/FFF-666/SnowLotus/releases/tag/v1.1) |
+| **Mac（Apple Silicon，macOS 14+）** | **雪莲 `SnowLotus-1.2.1-macOS-arm64.zip`** | [下载 v1.2.1 Release](https://github.com/FFF-666/SnowLotus/releases/tag/v1.2.1) |
 | **Mac（Intel x86_64）** | 暂不提供预编译包 | 仅在 Apple Silicon 上构建与验证 |
 | **Windows 10 / 11** | **无需安装雪莲**，直接使用系统自带媒体播放器、foobar2000 或 Exact Audio Copy（EAC） | 雪莲是为绕开 macOS `DiscRecording` 读 CD 掉盘问题而写的；Windows 原生读/抓音频 CD 本身稳定，无需额外套壳 |
 
 **macOS 安装与校验命令：**
 ```sh
-curl -LO https://github.com/FFF-666/SnowLotus/releases/download/v1.1/SnowLotus-1.1-macOS-arm64.zip
-shasum -a 256 SnowLotus-1.1-macOS-arm64.zip   # 与 Release 中 SHA256SUMS.txt 核对
-unzip SnowLotus-1.1-macOS-arm64.zip
+curl -LO https://github.com/FFF-666/SnowLotus/releases/download/v1.2.1/SnowLotus-1.2.1-macOS-arm64.zip
+shasum -a 256 SnowLotus-1.2.1-macOS-arm64.zip   # 与 Release 中 SHA256SUMS.txt 核对
+unzip SnowLotus-1.2.1-macOS-arm64.zip
 # 将「雪莲.app」拖进「应用程序」；应用为 ad-hoc 签名未公证，首次打开请右键「打开」或在「系统设置 → 隐私与安全性」放行
 ```
 
 **从源码构建（Apple Silicon，需 Xcode Command Line Tools）：**
 ```sh
 git clone https://github.com/FFF-666/SnowLotus.git && cd SnowLotus
-./build.sh
+./build.sh -O
 ```
+
+### v1.2.1 更新亮点
+- **歌单内实时搜索（`⌘F`）**：播放音乐 CD、本地专辑或数据音乐盘专辑时，可直接在曲目列表顶部搜索曲名、编号或文件名（支持空格分词多条件匹配）；点按结果立即播放，回车播放首条匹配，`Esc` 清空搜索；输入搜索词时空格键不会误触暂停/播放。
+- **跨专辑全盘搜歌**：在 50G / 100G 数据音乐盘的专辑浏览页搜索时，除匹配专辑与歌手外，同步检索全盘歌曲，点击即可跳入对应专辑并直接播放。
+- **包含 v1.2 数据音乐盘直读能力**：支持 50G/100G BDXL 数据音乐光盘、`snowlotus-index.json` 索引秒开、44.1–192 kHz 动态 Hi-Res 采样率切换、单曲预缓存 + SHA-256 校验与重读保护，以及 `tools/make_music_disc_index.py` 刻前索引脚本。
 
 ## 长话短说
 

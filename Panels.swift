@@ -27,8 +27,7 @@ struct Mini: View {
                     IconKey(icon: "xmark", hint: "关闭迷你播放器", size: 12, tint: .mist) { p.toggleMini() }
                 }
                 HStack(spacing: 6) {
-                    Text(p.exporting ? p
-                        .notice : (p.album?.artist ?? (p.local == nil ? "雪莲 · CD" : "雪莲 · 本地")))
+                    Text(p.exporting ? p.notice : (p.album?.artist ?? (p.dataDisc != nil ? "雪莲 · \(p.dataDisc!.mediaKind)" : (p.local == nil ? "雪莲 · CD" : "雪莲 · 本地"))))
                         .font(.system(size: 12)).foregroundStyle(Color.mist).lineLimit(1)
                     Spacer()
                     IconKey(icon: "backward.end.fill", hint: "上一首") { p.step(-1) }
@@ -261,7 +260,7 @@ struct About: View {
         VStack(spacing: 13) {
             Image(nsImage: logo).resizable().frame(width: 108, height: 108)
             Text("雪莲").font(.custom("Songti SC Bold", size: 29)).tracking(4)
-            Text("SNOW LOTUS   /   1.1").tracking(2).font(.system(size: 11, weight: .medium))
+            Text("SNOW LOTUS   /   1.2.1").tracking(2).font(.system(size: 11, weight: .medium))
                 .foregroundStyle(Color.mist)
             Divider().padding(.vertical, 5)
             Text("作者").foregroundStyle(Color.mist).font(.callout)

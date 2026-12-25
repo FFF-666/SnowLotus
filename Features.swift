@@ -73,7 +73,7 @@ struct Catalog: Codable {
 }
 
 enum Metadata {
-    static let agent = "SnowLotus/1.1 (https://github.com/FFF-666/SnowLotus)"
+    static let agent = "SnowLotus/1.2.1 (https://github.com/FFF-666/SnowLotus)"
     static func get(_ url: URL, limit: Int) async throws -> Data {
         var req = URLRequest(url: url, timeoutInterval: 16)
         req.setValue(agent, forHTTPHeaderField: "User-Agent")

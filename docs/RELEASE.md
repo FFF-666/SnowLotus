@@ -1,3 +1,14 @@
+# 雪莲 1.2.1 · 歌单实时搜索与数据音乐盘直读
+
+## v1.2.1（2026-12-25）
+
+- **播放时实时搜歌（`⌘F`）**：音乐 CD、本地资料库专辑与数据音乐盘专辑的曲目列表顶部均新增搜索栏；支持按曲名、编号、文件名及多关键词（空格分隔）实时过滤，显示 `匹配 X / Y 首`，保留原始曲目索引，点击即播、回车播首条、`Esc` 清空；聚焦搜索框时自动屏蔽空格键播放/暂停快捷键。
+- **数据盘全盘跨专辑搜歌**：在 50G / 100G 数据音乐光盘的专辑浏览页搜索时，同步列出所有专辑中匹配的歌曲，点按即可进入专辑并立即播放该首。
+- **整合 v1.2 数据音乐盘直读**：支持 50G / 100G 数据音乐光盘、`snowlotus-index.json` 索引秒开、44.1–192 kHz 动态 Hi-Res 采样率切换、单曲预缓存 + SHA-256 校验重读、LRU 缓存清理、退盘自动清空缓存与 `tools/make_music_disc_index.py` 刻前索引脚本。
+- **下载**：[SnowLotus-1.2.1-macOS-arm64.zip](https://github.com/FFF-666/SnowLotus/releases/download/v1.2.1/SnowLotus-1.2.1-macOS-arm64.zip) · [SHA256SUMS.txt](https://github.com/FFF-666/SnowLotus/releases/download/v1.2.1/SHA256SUMS.txt)
+
+---
+
 # 雪莲 1.1 · 首个公开版本
 
 **我只是想听张 CD，最后写了个播放器。**
